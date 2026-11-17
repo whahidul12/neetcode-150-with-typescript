@@ -13,7 +13,7 @@ Example 2:
 Input: nums = [7]
 ```
 
-Output: [[7]]
+Output: `[[7]]`
 
 Constraints:
 
